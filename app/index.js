@@ -85,7 +85,7 @@ import Title from "../components/Title";
 import AppInput from "../components/AppInput";
 import AppButton from "../components/AppButton";
 import AppText from "../components/AppText";
-
+import { supabase } from "../services/supabaseClient";
 import { schema } from "../features/zodlogin";
 import { login } from "../services/loginService";
 

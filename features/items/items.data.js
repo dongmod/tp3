@@ -1,4 +1,4 @@
-export const items = [
+/*export const items = [
   {
     id: "1",
     name: "Espresso",
@@ -124,3 +124,4 @@ export const items = [
     image: require("../../assets/images/cap.jpg")
   }
 ];
+*/

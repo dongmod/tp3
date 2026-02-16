@@ -2,7 +2,7 @@ import { createClient } from "@supabase/supabase-js";
 
 const logger = (...args) => console.log("[LoginService]", ...args);
 
-// ⚠️ Mets ici ta vraie clé ANON
+
 import { supabase } from "./supabaseClient";
 
 export async function login({ email, pass }) {
@@ -19,7 +19,7 @@ export async function login({ email, pass }) {
     throw error;
   }
 
-  return data;
+  return data.user;
 }
 
 export async function signup({ email, pass }) {
